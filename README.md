@@ -61,6 +61,10 @@ Puzzles are generated from a blank grid by applying valid moves, which guarantee
 * Assembled through-hole switches and Pico headers on the manufactured PCB.
 * Used MicroPython for game logic and hardware testing, including mapping the serpentine LED chain.
 
+## PCB Production Pictures
+!\[Front of the PCB](media/pcb-front.jpg)
+!\[Back of the PCB](media/pcb-back.jpg)
+
 ## Next steps
 
 * Expand the matrix to 10x10 or 15x15

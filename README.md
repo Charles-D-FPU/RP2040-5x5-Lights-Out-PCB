@@ -63,6 +63,7 @@ Puzzles are generated from a blank grid by applying valid moves, which guarantee
 
 ## PCB Production Pictures
 !\[Front of the PCB](media/pcb-front.jpg)
+
 !\[Back of the PCB](media/pcb-back.jpg)
 
 ## Next steps

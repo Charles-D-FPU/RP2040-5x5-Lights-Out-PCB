@@ -2,9 +2,9 @@
 
 **A physical implementation of the Lights Out puzzle, designed in KiCad and controlled by a Raspberry Pi Pico.**
 
-!\[Completed 5×5 Lights Out prototype](media/board-front.jpg)
+!\[Completed 5×5 Lights Out prototype](Media/board-front.jpg)
 
-!\[Video](media/board\_video.mp4)
+!\[Video](Media/board\_video.mp4)
 
 **Project status:** Functional prototype.
 
@@ -62,9 +62,9 @@ Puzzles are generated from a blank grid by applying valid moves, which guarantee
 * Used MicroPython for game logic and hardware testing, including mapping the serpentine LED chain.
 
 ## PCB Production Pictures
-!\[Front of the PCB](media/pcb-front.jpg)
+!\[Front of the PCB](Media/pcb-front.jpg)
 
-!\[Back of the PCB](media/pcb-back.jpg)
+!\[Back of the PCB](Media/pcb-back.jpg)
 
 ## Next steps
 

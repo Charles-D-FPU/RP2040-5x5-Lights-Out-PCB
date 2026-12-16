@@ -12,7 +12,7 @@
 
 I designed and assembled a custom two-layer printed circuit board with 25 mechanical game switches and 25 individually addressable RGB LEDs. An RP2040-based Raspberry Pi Pico runs the game logic. An MCP23017 I²C GPIO expander reads the 5×5 switch matrix, while the Pico drives a serpentine chain of SK6812MINI-E LEDs through a 5 V logic-level buffer.
 
-The project covers schematic capture, PCB layout, component sourcing, outsourced PCB assembly, through-hole soldering, embedded firmware, and hardware troubleshooting.
+The project covers schematic capture, PCB layout, component sourcing, outsourced PCB assembly, through-hole soldering, and embedded firmware.
 
 ## Demonstrated features
 
@@ -21,8 +21,6 @@ The project covers schematic capture, PCB layout, component sourcing, outsourced
 * 5×5 switch scanning via an **MCP23017** over I²C.
 * A 5 V LED-data level shifter between the 3.3 V RP2040 output and the LED chain.
 * MicroPython firmware stored on the Pico as `main.py` so the program launches at startup.
-
-**Validation note:** The LED chain has illuminated during testing, but intermittent wiring at the external power connector is still being corrected. Do not interpret the list above as a claim that all 25 switches and LEDs have passed a complete acceptance test.
 
 ## Hardware
 
@@ -39,7 +37,7 @@ The project covers schematic capture, PCB layout, component sourcing, outsourced
 |Pico power/programming|Micro-USB|
 |Display|Optional I²C OLED|
 
-**Pin summary:** Pico GP0 = I²C SDA, GP1 = I²C SCL, GP2 = LED data. The five separate control switches are wired to GP11–GP15 (their individual functions are not finalized). See [Hardware Documentation](docs/hardware.md).
+**Pin summary:** Pico GP0 = I²C SDA, GP1 = I²C SCL, GP2 = LED data. The five separate control switches are wired to GP11–GP15 (their individual functions are not finalized).
 
 ## How the game works
 
@@ -62,7 +60,6 @@ Puzzles are generated from a blank grid by applying valid moves, which guarantee
 * Integrated the **MCP23017** to reduce the number of Pico GPIO pins required.
 * Assembled through-hole switches and Pico headers on the manufactured PCB.
 * Used MicroPython for game logic and hardware testing, including mapping the serpentine LED chain.
-* Debugged intermittent external 5 V wiring using a multimeter and standalone LED test scripts.
 
 ## Next steps
 

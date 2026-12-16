@@ -62,9 +62,11 @@ Puzzles are generated from a blank grid by applying valid moves, which guarantee
 * Used MicroPython for game logic and hardware testing, including mapping the serpentine LED chain.
 
 ## PCB Production Pictures
-!\[Front of the PCB](Media/front.png)
 
-!\[Back of the PCB](Media/back.png)
+<p align="center">
+  <img src="Media/front.png" alt="Front of PCB" width="48%">
+  <img src="Media/back.png" alt="Back of PCB" width="48%">
+</p>
 
 ## Next steps
 
